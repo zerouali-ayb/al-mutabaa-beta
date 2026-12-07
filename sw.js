@@ -1,9 +1,9 @@
 /* Service Worker — المتابعة التربوية. يُولَّد الإصدار وقائمة الملفات أثناء البناء. */
-const VERSION = '5a8687c453da';
+const VERSION = 'a27a59792513';
 const PREFIX = 'mutabaa-beta-'; // النسخة الأصلية والتجريبية على الموقع نفسه: لكل منهما ذاكرتها
 const CACHE = `${PREFIX}${VERSION}`;
 const mine = (k) => k.startsWith(PREFIX) && (PREFIX !== 'mutabaa-' || !k.startsWith('mutabaa-beta-'));
-const FILES = ["./","_headers","about.html","app.css","app.js","bg.js","fonts/OFL.txt","fonts/amiri.woff","fonts/noto-naskh.woff","google81ec3b9057f6f263.html","icon-192.png","icon-512-maskable.png","icon-512.png","index.html","manifest.webmanifest","noindex-gh.js","og.png","pdf.worker.min.js","privacy.html","robots.txt"];
+const FILES = ["./","_headers","about.html","app.css","app.js","bg.js","fonts/OFL.txt","fonts/amiri.woff","fonts/noto-naskh.woff","fonts/ui-sans-bold.woff","fonts/ui-sans-medium.woff","fonts/ui-sans-regular.woff","fonts/ui-sans-semibold.woff","google81ec3b9057f6f263.html","icon-192.png","icon-512-maskable.png","icon-512.png","index.html","manifest.webmanifest","noindex-gh.js","og.png","pdf.worker.min.js","privacy.html","robots.txt"];
 
 self.addEventListener('install', (event) => {
   // تحديث تلقائي: الإصدار الجديد يتولى فور تخزينه (البيانات في IndexedDB لا تتأثر)
