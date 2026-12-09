@@ -28,5 +28,11 @@
    "purpose": "maskable"
   }
  ],
- "id": "mutabaa-beta"
+ "id": "mutabaa-beta",
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://zerouali-ayb.github.io/al-mutabaa-beta/manifest.webmanifest"
+  }
+ ]
 }
